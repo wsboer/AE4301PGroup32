@@ -64,9 +64,9 @@ long_outputs = [3 5 7 8 11 15];
 
 SS_long = ss(SS.A(long_states,long_states), SS.B(long_states,long_inputs),...
     SS.C(long_outputs,long_states), SS.D(long_outputs,long_inputs));
-SS_long.StateName = SS.StateName(long_states);
-SS_long.InputName = SS.InputName(long_inputs);
-SS_long.OutputName = SS.OutputName(long_outputs);
+SS_long.StateName = SS.StateName(long_states)
+SS_long.InputName = SS.InputName(long_inputs)
+SS_long.OutputName = SS.OutputName(long_outputs)
 
 %%%%%%%%%%%%%%%%%%%%
 %% Lateral Direction
@@ -78,15 +78,15 @@ lat_outputs = [4 6 7 9 10 12];
 
 SS_lat = ss(SS.A(lat_states,lat_states), SS.B(lat_states,lat_inputs),...
     SS.C(lat_outputs,lat_states), SS.D(lat_outputs,lat_inputs));
-SS_lat.StateName = SS.StateName(lat_states);
-SS_lat.InputName = SS.InputName(lat_inputs);
-SS_lat.OutputName = SS.OutputName(lat_outputs);
+SS_lat.StateName = SS.StateName(lat_states)
+SS_lat.InputName = SS.InputName(lat_inputs)
+SS_lat.OutputName = SS.OutputName(lat_outputs)
 
 %% Numeric state-space matrices for controller design
 % Perturbations about trim: dx = A*x + B*u, y = C*x + D*u.
 [A,B,C,D] = ssdata(SS);
-[A_long,B_long,C_long,D_long] = ssdata(SS_long);
-[A_lat,B_lat,C_lat,D_lat] = ssdata(SS_lat);
+[A_long,B_long,C_long,D_long] = ssdata(SS_long)
+[A_lat,B_lat,C_lat,D_lat] = ssdata(SS_lat)
 
 fidelity_names = {'Low fidelity','High fidelity'};
 fidelity_name = fidelity_names{fidelity+1};
