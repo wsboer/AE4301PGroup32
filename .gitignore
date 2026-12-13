@@ -8,7 +8,6 @@
 slprj/
 sccprj/
 codegen/
-*.mex*
 
 # MATLAB temp/packaging
 *.mlappinstall
