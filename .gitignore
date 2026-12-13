@@ -1,0 +1,24 @@
+# MATLAB / Simulink autosaves and caches
+*.asv
+*.m~
+*.autosave
+*.slxc
+*.slx.r*
+*.mdl.r*
+slprj/
+sccprj/
+codegen/
+*.mex*
+
+# MATLAB temp/packaging
+*.mlappinstall
+*.mltbx
+helpsearch*/
+
+# Sim outputs
+results/
+*.fig
+
+# OS clutter
+.DS_Store
+Thumbs.db
