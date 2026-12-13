@@ -1,0 +1,7 @@
+* text=auto
+*.dat -text
+*.slx binary
+*.mat binary
+*.mex* binary
+*.fig binary
+*.mlx binary
